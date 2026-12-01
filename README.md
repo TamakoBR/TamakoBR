@@ -1,10 +1,22 @@
-## Oi, eu sou o Gabriel 👋
+# Gabriel Souza
 
-🧠Sou estudante de TI, Análise e Desenvolvimento de Sistemas na Uniasselvi<br/>
-🖥️Python Developer by Suzano - DIO<br/>
-📚Faço alguns programas e projetos para manter minha consistência nos estudos<br/>
-🔎Procurando por uma oportunidade de trabalho na área como Jr. Meu [LinkedIn](https://www.linkedin.com/in/gabriel-de-souza-santos-87b0782b7/)
+Estudante de Análise e Desenvolvimento de Sistemas (4º período, Uninter) construindo projetos de back-end com Python.
 
+## O que estou construindo
+
+- **[API de Tarefas](https://github.com/TamakoBR/API_Tarefas)** — API REST em FastAPI + SQLite com CRUD completo, paginação com `limit` e `offset`, validação com Pydantic e testes automatizados com pytest.
+- **Quincey** *(em desenvolvimento)* — assistente de IA que se conecta às ferramentas que eu uso para executar tarefas, não só conversar sobre elas.
+
+## Stack
+
+Python · FastAPI · SQLite · Pydantic · pytest · Git e GitHub
+
+Também: JavaScript, C#, HTML/CSS e Azure (básico)
+
+## Onde me encontrar
+
+- LinkedIn: [gabriel-souza-deev](https://www.linkedin.com/in/gabriel-souza-deev)
+- Email: gabriel04122004@gmail.com
 
 
 ## 🌐 Socials:
